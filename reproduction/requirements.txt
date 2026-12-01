@@ -1,0 +1,8 @@
+numpy==2.3.5
+pandas==2.3.0
+scipy==1.16.0
+scikit-learn==1.7.0
+openpyxl==3.1.5
+matplotlib
+tqdm
+torch==2.7.1

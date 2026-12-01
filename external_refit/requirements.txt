@@ -1,0 +1,11 @@
+# Recorded Windows Python 3.12 dependencies. Install the matching CUDA 12.8
+# PyTorch 2.7.1 wheel for a new GPU refit. Scoring needs only NumPy and pandas.
+matplotlib==3.10.3
+numpy==2.3.5
+pandas==2.3.0
+scipy==1.16.0
+scikit-learn==1.7.0
+threadpoolctl==3.6.0
+torch==2.7.1
+tqdm==4.67.1
+xgboost==3.0.2
